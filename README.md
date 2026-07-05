@@ -421,8 +421,8 @@ Untuk deployment ke hosting:
 
 **Nama:** Zainuddin Muhammad Zakiy  
 **NIM:** 23552011173  
-**Institusi:** SMK Perekonomian Nugraha  
-**Email:** admin@OmJekCourse.id
+**Institusi:** SMK Pena Nugraha Indonesia
+**Email:** zmzakiy@gmail.com
 
 ---
 
