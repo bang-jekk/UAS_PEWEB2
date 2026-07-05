@@ -33,37 +33,37 @@
 
 ## 📸 Screenshot Aplikasi
 
-### 1️⃣ Landing Page - Hero Section
+### 1️⃣ Halaman Login Sang Admin
 ![Screenshot 1](./SS_PEWEB2_1.PNG)
 
-### 2️⃣ Landing Page - Daftar Kursus
+### 2️⃣ Halaman Dashboard
 ![Screenshot 2](./SS_PEWEB2_2.PNG)
 
-### 3️⃣ Landing Page - Galeri & Footer
+### 3️⃣ Halaman Managemen Kursus - CRUD
 ![Screenshot 3](./SS_PEWEB2_3.PNG)
 
-### 4️⃣ Form Pendaftaran User
+### 4️⃣ Halaman Kelola Tambah Kursus - CRUD
 ![Screenshot 4](./SS_PEWEB2_4.PNG)
 
-### 5️⃣ Login Admin
+### 5️⃣ Halaman Edit Kursus - CRUD
 ![Screenshot 5](./SS_PEWEB2_5.PNG)
 
-### 6️⃣ Dashboard Admin - Analytics & Charts
+### 6️⃣ Halaman Data Pendaftar Kursus Pending / Lunas
 ![Screenshot 6](./SS_PEWEB2_6.PNG)
 
-### 7️⃣ Dashboard Admin - Instructor Info
+### 7️⃣ Halaman Update Data Pendaftar Kursus Pending / Lunas
 ![Screenshot 7](./SS_PEWEB2_7.PNG)
 
-### 8️⃣ Manajemen Kursus - Daftar Kursus
+### 8️⃣ Halaman Cetak Laporan via PDF
 ![Screenshot 8](./SS_PEWEB2_8.PNG)
 
-### 9️⃣ Manajemen Kursus - Tambah Kursus
+### 9️⃣ Halaman Index sang Calon Anggota Kursus
 ![Screenshot 9](./SS_PEWEB2_9.PNG)
 
-### 🔟 Manajemen Pendaftar & Status Pembayaran
+### 🔟 Halaman Index
 ![Screenshot 10](./SS_PEWEB2_10.PNG)
 
-### 1️⃣1️⃣ Export PDF Laporan Pendaftar
+### 1️⃣1️⃣ Halaman Form Pendaftaran Kursus
 ![Screenshot 11](./SS_PEWEB2_11.PNG)
 
 ---
