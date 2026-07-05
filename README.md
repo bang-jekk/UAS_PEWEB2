@@ -1,8 +1,8 @@
-# 📚 TechCourse - Platform Kursus Online
+# 📚 OmJekCourse - Platform Kursus Online
 
 ## 📖 Deskripsi Aplikasi
 
-**TechCourse** adalah sebuah **Full-Stack Web Application** yang merupakan platform manajemen kursus online. Aplikasi ini memungkinkan pengguna untuk melihat daftar kursus yang tersedia, mendaftar ke kursus pilihan mereka, dan administrator dapat mengelola kursus, data pendaftar, serta status pembayaran.
+**OmJekCourse** adalah sebuah **Full-Stack Web Application** yang merupakan platform manajemen kursus online. Aplikasi ini memungkinkan pengguna untuk melihat daftar kursus yang tersedia, mendaftar ke kursus pilihan mereka, dan administrator dapat mengelola kursus, data pendaftar, serta status pembayaran.
 
 ### Fitur Utama:
 
@@ -232,7 +232,7 @@ $conn->set_charset("utf8mb4");
 **2. Insert admin default:**
 ```sql
 INSERT INTO admin_login (username, password, email) 
-VALUES ('admin', 'admin123', 'admin@techcourse.id');
+VALUES ('admin', 'admin123', 'admin@OmJekCourse.id');
 ```
 
 ⚠️ **Catatan:** Password sebaiknya di-hash menggunakan `password_hash()` untuk production:
@@ -422,7 +422,7 @@ Untuk deployment ke hosting:
 **Nama:** Zainuddin Muhammad Zakiy  
 **NIM:** 23552011173  
 **Institusi:** SMK Perekonomian Nugraha  
-**Email:** admin@techcourse.id
+**Email:** admin@OmJekCourse.id
 
 ---
 
