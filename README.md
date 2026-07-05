@@ -419,10 +419,10 @@ Untuk deployment ke hosting:
 
 ## 👨‍💻 Informasi Developer
 
-**Nama:** Zainuddin Muhammad Zakiy  
-**NIM:** 23552011173  
-**Institusi:** SMK Pena Nugraha Indonesia
-**Email:** zmzakiy@gmail.com
+- **Nama:** Zainuddin Muhammad Zakiy  
+- **NIM:** 23552011173  
+- **Institusi:** SMK Pena Nugraha Indonesia
+- **Email:** zmzakiy@gmail.com
 
 ---
 
